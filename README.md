@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MACF860724HOCRRD00
+MACF860724HOCRRD00
